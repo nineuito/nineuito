@@ -8,16 +8,34 @@
 
 ---
 
-I'm a Full-Stack Developer building web products end to end - from the database schema to the
-interface.
+I'm a full-stack developer building web products end to end: SaaS, CRM, booking and e-commerce
+platforms that run in production.
 
-My daily stack is TypeScript: **Next.js** and **React** on the front, **NestJS** and **Node.js**
-on the back, **PostgreSQL** underneath. I care about clean architecture, predictable state and
-pages that load fast.
+Day to day it is TypeScript: **NestJS** and **Node.js** over **PostgreSQL**, with **Next.js** and
+**React** in front. I care about what keeps a product cheap to change after the first release:
+clear boundaries between modules, state that is easy to reason about, and speed that is measured,
+not guessed.
 
-Most of my commercial code lives in private repositories. One project built in the open:
-**[khrum](https://github.com/nineuito/khrum)** - Next.js 16 App Router, Tailwind v4,
-next-intl (UA/EN), Zustand cart. [Live demo](https://hrust-iota.vercel.app)
+Most of my work is commercial and private. One project is in the open:
+
+<p>
+<a href="https://github.com/nineuito/opensky-drive">
+  <img src="https://raw.githubusercontent.com/nineuito/opensky-drive/main/assets/readme/hero.svg" width="100%" alt="OpenSky Drive: talk to your Mac in whatever mix of languages you think in." />
+</a>
+</p>
+
+**[OpenSky Drive](https://github.com/nineuito/opensky-drive)** is a voice assistant that shares your
+Mac, written in Rust. I forked an open-source app that sent the microphone to one cloud API and
+understood only English, and rebuilt how it hears, thinks and remembers:
+
+- **On the device.** Speech is recognized and spoken on the Mac itself, in Ukrainian, Russian and
+  English mixed in one sentence.
+- **No single vendor.** Claude and GPT work behind the same session, and one can take over from the
+  other in the middle of a task.
+- **Memory by design.** A journal, sessions and facts in SQLite replace one endless conversation
+  that would get slower and more expensive with every request.
+- **Measured.** On an M4 the first sound of a reply comes 1.3 to 1.8 s after the last word, and
+  2,484 tests run without the network.
 
 ---
 
